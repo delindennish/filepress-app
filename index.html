@@ -41,6 +41,41 @@
     }
     h2 { margin-top: 0; font-size: 18px; color: #111827; }
     p, li { color: #374151; font-size: 15px; }
+    .tiers {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin: 16px 0 20px;
+    }
+    .tier-card {
+      border: 1px solid #e2e4e9;
+      border-radius: 12px;
+      padding: 14px 16px;
+      background: #f9fafb;
+    }
+    .tier-price {
+      font-size: 20px;
+      font-weight: 700;
+      color: #111827;
+      margin: 4px 0;
+    }
+    .tier-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: #1d4ed8;
+    }
+    .pay-btn {
+      display: inline-block;
+      background: #1d4ed8;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 12px 22px;
+      border-radius: 10px;
+    }
+    .pay-btn:hover { background: #1e40af; }
+    a { color: #1d4ed8; }
     footer { text-align: center; font-size: 13px; color: #6b7280; margin-top: 32px; }
   </style>
 </head>
@@ -49,16 +84,44 @@
     <span class="badge">100% Offline • Zero Ads • Android Utility</span>
     <h1>FilePress</h1>
     <p>
-      FilePress is a free, offline Android utility developed by Delin Dennish for compressing
+      FilePress is a free, offline-first Android utility developed by Delin Dennish for compressing
       images, PDFs, audio/video files, and passport/ID photos directly on your device without
       uploading files to any server.
     </p>
   </header>
 
+  <section id="support">
+    <h2>Support FilePress Development</h2>
+    <p>
+      All core features in FilePress are 100% free with no paywalls or subscriptions. If FilePress
+      saves you time, you can make an optional, voluntary contribution to support ongoing app updates:
+    </p>
+    <div class="tiers">
+      <div class="tier-card">
+        <div class="tier-title">Quick Chai</div>
+        <div class="tier-price">₹29</div>
+        <p style="margin: 0; font-size: 13px;">Small appreciation tip for independent development.</p>
+      </div>
+      <div class="tier-card">
+        <div class="tier-title">Coffee Boost</div>
+        <div class="tier-price">₹49</div>
+        <p style="margin: 0; font-size: 13px;">Helps fuel new tools and performance improvements.</p>
+      </div>
+      <div class="tier-card">
+        <div class="tier-title">Super Supporter</div>
+        <div class="tier-price">₹149</div>
+        <p style="margin: 0; font-size: 13px;">Major contribution toward long-term maintenance.</p>
+      </div>
+    </div>
+    <a class="pay-btn" href="https://delin-.mojo.page/support-filepress-development" target="_blank" rel="noopener noreferrer">
+      Support FilePress via Instamojo →
+    </a>
+  </section>
+
   <section id="contact">
     <h2>Contact Us</h2>
-    <p><strong>Developer:</strong> Delin </p>
-    <p><strong>Support Email:</strong> delindennish@gmail.com</p>
+    <p><strong>Developer:</strong> Delin Dennish</p>
+    <p><strong>Support Email:</strong> <a href="mailto:delindennish@gmail.com">delindennish@gmail.com</a></p>
     <p><strong>Location:</strong> Bengaluru, Karnataka, India</p>
   </section>
 
@@ -68,7 +131,7 @@
       FilePress operates completely offline on your Android device. The app does not request
       Internet access, does not collect personal files, analytics, or usage telemetry, and never
       transmits your photos, documents, or videos to external servers. Voluntary supporter
-      payments are processed securely via Razorpay's hosted payment checkout.
+      contributions are processed securely via Instamojo&rsquo;s hosted payment checkout.
     </p>
   </section>
 
@@ -78,6 +141,7 @@
       FilePress is provided as a free utility for personal and educational document processing.
       All core features remain unlocked without payment. Any financial contribution made through
       our support page is a voluntary tip to support ongoing independent software development.
+      Read our full <a href="https://delindennish.github.io/filepress-app/terms.html">Terms and Conditions</a>.
     </p>
   </section>
 
@@ -87,13 +151,16 @@
       Because contributions are voluntary developer tips rather than physical goods or paid
       subscriptions, contributions are generally non-refundable once completed. If an amount is
       debited twice due to a technical or network error, please email
-      <strong>delindennish@gmail.com</strong> within 7 days with your transaction ID for a full
-      refund of the duplicate charge.
+      <strong>delindennish@gmail.com</strong> within 3 days with your transaction ID for a full
+      refund of the duplicate charge. Read our full
+      <a href="https://delindennish.github.io/filepress-app/refund.html">Refund and Cancellation Policy</a>.
     </p>
   </section>
 
   <footer>
-    &copy; 2026 FilePress • Developed by Delin Dennish
+    &copy; 2026 FilePress &bull; Developed by Delin Dennish &bull;
+    <a href="https://delindennish.github.io/filepress-app/terms.html">Terms</a> &bull;
+    <a href="https://delindennish.github.io/filepress-app/refund.html">Refund Policy</a>
   </footer>
 </body>
 </html>
